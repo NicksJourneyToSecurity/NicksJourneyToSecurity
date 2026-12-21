@@ -17,4 +17,4 @@ I learn by building. My home lab runs a Wazuh SIEM monitoring a hardened Ubuntu 
 - **Tools:** Python, Git and GitHub, Pandas, Jupyter
 
 ## Get in touch
-[LinkedIn](https://www.linkedin.com/in/nick-preece-53aab9145)
+[LinkedIn](https://www.linkedin.com/in/nikieta-preece)
